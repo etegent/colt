@@ -2,9 +2,6 @@ name: CI/CD Pipeline
 on:
   push:
     branches: [ dev ]
-  pull_request:
-    branches: [ dev ]
-    types: [ merged ]
   workflow_dispatch:
 
 jobs:
