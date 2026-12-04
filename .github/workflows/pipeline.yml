@@ -1,11 +1,9 @@
 name: CI/CD Pipeline
-env:
-  TEST_PROJECT_DIR: tests
 on:
   push:
-    branches: [ main ]
+    branches: [ main, dev ]
   pull_request:
-    branches: [ main ]
+    branches: [ main, dev ]
   workflow_dispatch:
 
 jobs:
@@ -21,16 +19,16 @@ jobs:
           python-version: "3.11"
 
       - name: Install project
-        run: pip install .
+        run: pip install .[all]
 
       - name: Install pre-commit
-        run: pip install pre-commit
+        run: pip install pre-commit requests
 
       - name: Run pre-commit hooks
         run: pre-commit run --all-files
 
       - name: Install test dependencies
-        run: pip install pytest syrupy
+        run: pip install pytest syrupy seaborn
 
       - name: Run tests
-        run: pytest "${env.TEST_PROJECT_DIR}"
+        run: pytest
