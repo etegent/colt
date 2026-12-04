@@ -1,0 +1,113 @@
+[build-system]
+requires = ["setuptools>=64.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "etegent-colt"
+authors = [
+    {name = "Matt Heeter", email = "matt.heeter@etegent.com"}
+]
+maintainers = [
+    {name = "Matt Heeter", email = "matt.heeter@etegent.com"},
+    {name = "Charles Hill", email = "charles.hill@etegent.com"}
+]
+description = "COrrective Lens for Testing"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "typing-extensions~=4.4",
+    "numpy>=2.4.4",
+    "matplotlib>=3.10.8",
+    "scipy>=1.16.3",
+    "scikit-learn",
+    "typer",
+    "rich",
+    "pillow",
+    "rasterio",
+    "markdown-pytest"
+]
+license = "MIT"
+license-files = ["license_header.txt"]
+dynamic = ["version"]
+classifiers = ["Private :: Do Not Upload"]
+
+[project.optional-dependencies]
+similarity = [
+    "pandas",
+    "torch",
+    "torchvision>=0.18",
+    "tqdm"
+]
+clip = [
+    "ftfy",
+    "regex",
+    "torch",
+    "torchvision>=0.18",
+    "tqdm",
+    "clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"
+]
+cleanlab = [
+    "cleanlab"
+]
+all = [
+    "etegent-colt[similarity,clip,cleanlab]"
+]
+
+[project.scripts]
+colt = "colt.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "colt.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = ["--import-mode=importlib"]
+testpaths = ["tests", "docs/info"]
+pythonpath = "src"
+
+[tool.coverage.run]
+command_line = "-m pytest"
+source = [ "src" ]
+
+[tool.coverage.report]
+precision = 2
+fail_under = 0
+sort = "-cover"
+include_namespace_packages = true
+exclude_also = [
+    "@(abc\\.)?abstractmethod",
+    "raise NotImplementedError"
+]
+omit = [
+    "*/tests/*"
+]
+
+[tool.coverage.html]
+title = "COLT Coverage report"
+
+[tool.uv]
+default-groups = ["dev", "docs"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "pytest-cov>=7.0.0",
+    "syrupy>=5.0.0",
+    "pydocstyle",
+    "ipywidgets",
+    "jupyter",
+]
+docs = [
+    "markdown>=3.9",
+    "mdx-include>=1.4.2",
+    "mkdocs>=1.1.2,<=1.6.1",
+    "mkdocs-gen-files>=0.6.0",
+    "mkdocs-literate-nav>=0.6.2",
+    "mkdocs-material>=9.1.19",
+    "mkdocs-section-index>=0.3.10",
+    "mkdocstrings-python>=1.18.2",
+    "pyyaml>=6.0.1",
+    "griffe-inherited-docstrings",
+]

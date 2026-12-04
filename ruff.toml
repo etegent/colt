@@ -1,0 +1,39 @@
+line-length = 120
+
+
+[lint]
+select = [
+    # pycodestyle
+    "E",
+    # pydocstyle
+    "D",
+    # Pyflakes
+    "F",
+    # pyupgrade
+    "UP",
+    # flake8-bugbear
+    "B",
+    # flake8-simplify
+    "SIM",
+    # isort
+    "I",
+]
+extend-ignore = [
+    "F722", # conflicts with jaxtyping.
+    "D100", # undocumented-public-module
+]
+
+[lint.per-file-ignores]
+# Ignore pydocstyle rules everywhere except for the `src/` directory.
+"!src/**.py" = ["D"]
+
+[lint.pydocstyle]
+convention = "google"
+ignore-var-parameters = true
+ignore-decorators = ["typing.overload", "typing_extensions.overload", "tp.overload"]
+
+[lint.isort]
+section-order = [
+    "future", "standard-library", "third-party", "first-party", "local-folder"
+]
+known-first-party = ["colt"]

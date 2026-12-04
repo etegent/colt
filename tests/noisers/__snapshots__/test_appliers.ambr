@@ -1,0 +1,16 @@
+# serializer version: 1
+# name: test_cluster_applier
+  set({
+    8,
+    9,
+    13,
+    19,
+    20,
+    26,
+    35,
+    57,
+    72,
+    73,
+    93,
+  })
+# ---

@@ -1,0 +1,1201 @@
+# serializer version: 1
+# name: test_max_probs_combiner
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.1
+  0.0
+# ---
+# name: test_max_probs_combiner.10
+  0.0
+# ---
+# name: test_max_probs_combiner.11
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.12
+  0.0
+# ---
+# name: test_max_probs_combiner.13
+  0.0
+# ---
+# name: test_max_probs_combiner.14
+  0.0
+# ---
+# name: test_max_probs_combiner.15
+  0.0
+# ---
+# name: test_max_probs_combiner.16
+  0.0
+# ---
+# name: test_max_probs_combiner.17
+  0.0
+# ---
+# name: test_max_probs_combiner.18
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.19
+  0.0
+# ---
+# name: test_max_probs_combiner.2
+  0.0
+# ---
+# name: test_max_probs_combiner.20
+  0.0
+# ---
+# name: test_max_probs_combiner.21
+  1.0
+# ---
+# name: test_max_probs_combiner.22
+  0.0
+# ---
+# name: test_max_probs_combiner.23
+  0.0
+# ---
+# name: test_max_probs_combiner.24
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.25
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.26
+  0.0
+# ---
+# name: test_max_probs_combiner.27
+  0.0
+# ---
+# name: test_max_probs_combiner.28
+  0.0
+# ---
+# name: test_max_probs_combiner.29
+  0.0
+# ---
+# name: test_max_probs_combiner.3
+  1.0
+# ---
+# name: test_max_probs_combiner.30
+  0.0
+# ---
+# name: test_max_probs_combiner.31
+  0.0
+# ---
+# name: test_max_probs_combiner.32
+  0.0
+# ---
+# name: test_max_probs_combiner.33
+  0.0
+# ---
+# name: test_max_probs_combiner.34
+  0.0
+# ---
+# name: test_max_probs_combiner.35
+  0.0
+# ---
+# name: test_max_probs_combiner.36
+  0.0
+# ---
+# name: test_max_probs_combiner.37
+  0.0
+# ---
+# name: test_max_probs_combiner.38
+  0.0
+# ---
+# name: test_max_probs_combiner.39
+  0.0
+# ---
+# name: test_max_probs_combiner.4
+  0.0
+# ---
+# name: test_max_probs_combiner.40
+  0.0
+# ---
+# name: test_max_probs_combiner.41
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.42
+  0.0
+# ---
+# name: test_max_probs_combiner.43
+  0.0
+# ---
+# name: test_max_probs_combiner.44
+  0.0
+# ---
+# name: test_max_probs_combiner.45
+  0.0
+# ---
+# name: test_max_probs_combiner.46
+  1.0
+# ---
+# name: test_max_probs_combiner.47
+  0.0
+# ---
+# name: test_max_probs_combiner.48
+  0.0
+# ---
+# name: test_max_probs_combiner.49
+  0.0
+# ---
+# name: test_max_probs_combiner.5
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.50
+  1.0
+# ---
+# name: test_max_probs_combiner.51
+  0.0
+# ---
+# name: test_max_probs_combiner.52
+  0.0
+# ---
+# name: test_max_probs_combiner.53
+  0.0
+# ---
+# name: test_max_probs_combiner.54
+  0.0
+# ---
+# name: test_max_probs_combiner.55
+  0.0
+# ---
+# name: test_max_probs_combiner.56
+  0.0
+# ---
+# name: test_max_probs_combiner.57
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.58
+  0.0
+# ---
+# name: test_max_probs_combiner.59
+  0.0
+# ---
+# name: test_max_probs_combiner.6
+  0.0
+# ---
+# name: test_max_probs_combiner.60
+  0.0
+# ---
+# name: test_max_probs_combiner.61
+  0.0
+# ---
+# name: test_max_probs_combiner.62
+  0.0
+# ---
+# name: test_max_probs_combiner.63
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.64
+  0.0
+# ---
+# name: test_max_probs_combiner.65
+  0.0
+# ---
+# name: test_max_probs_combiner.66
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.67
+  0.0
+# ---
+# name: test_max_probs_combiner.68
+  0.0
+# ---
+# name: test_max_probs_combiner.69
+  0.0
+# ---
+# name: test_max_probs_combiner.7
+  0.0
+# ---
+# name: test_max_probs_combiner.70
+  0.0
+# ---
+# name: test_max_probs_combiner.71
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.72
+  0.0
+# ---
+# name: test_max_probs_combiner.73
+  0.0
+# ---
+# name: test_max_probs_combiner.74
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.75
+  0.0
+# ---
+# name: test_max_probs_combiner.76
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.77
+  0.0
+# ---
+# name: test_max_probs_combiner.78
+  0.0
+# ---
+# name: test_max_probs_combiner.79
+  0.0
+# ---
+# name: test_max_probs_combiner.8
+  0.0
+# ---
+# name: test_max_probs_combiner.80
+  0.0
+# ---
+# name: test_max_probs_combiner.81
+  1.0
+# ---
+# name: test_max_probs_combiner.82
+  0.0
+# ---
+# name: test_max_probs_combiner.83
+  0.0
+# ---
+# name: test_max_probs_combiner.84
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.85
+  1.0
+# ---
+# name: test_max_probs_combiner.86
+  0.0
+# ---
+# name: test_max_probs_combiner.87
+  0.0
+# ---
+# name: test_max_probs_combiner.88
+  0.0
+# ---
+# name: test_max_probs_combiner.89
+  0.0
+# ---
+# name: test_max_probs_combiner.9
+  1.0
+# ---
+# name: test_max_probs_combiner.90
+  1.0
+# ---
+# name: test_max_probs_combiner.91
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.92
+  0.0
+# ---
+# name: test_max_probs_combiner.93
+  0.0
+# ---
+# name: test_max_probs_combiner.94
+  0.0
+# ---
+# name: test_max_probs_combiner.95
+  0.0
+# ---
+# name: test_max_probs_combiner.96
+  0.0
+# ---
+# name: test_max_probs_combiner.97
+  0.9996547102928162
+# ---
+# name: test_max_probs_combiner.98
+  0.0
+# ---
+# name: test_max_probs_combiner.99
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner
+  0.9998081922531128
+# ---
+# name: test_probabilistic_sum_combiner.1
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.10
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.11
+  0.9999858140945435
+# ---
+# name: test_probabilistic_sum_combiner.12
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.13
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.14
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.15
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.16
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.17
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.18
+  0.9997270703315735
+# ---
+# name: test_probabilistic_sum_combiner.19
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.2
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.20
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.21
+  1.0
+# ---
+# name: test_probabilistic_sum_combiner.22
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.23
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.24
+  0.999884307384491
+# ---
+# name: test_probabilistic_sum_combiner.25
+  0.9996572732925415
+# ---
+# name: test_probabilistic_sum_combiner.26
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.27
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.28
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.29
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.3
+  1.0
+# ---
+# name: test_probabilistic_sum_combiner.30
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.31
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.32
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.33
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.34
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.35
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.36
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.37
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.38
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.39
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.4
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.40
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.41
+  0.9998241662979126
+# ---
+# name: test_probabilistic_sum_combiner.42
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.43
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.44
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.45
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.46
+  1.0
+# ---
+# name: test_probabilistic_sum_combiner.47
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.48
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.49
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.5
+  0.9998323917388916
+# ---
+# name: test_probabilistic_sum_combiner.50
+  1.0
+# ---
+# name: test_probabilistic_sum_combiner.51
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.52
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.53
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.54
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.55
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.56
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.57
+  0.9997118711471558
+# ---
+# name: test_probabilistic_sum_combiner.58
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.59
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.6
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.60
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.61
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.62
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.63
+  0.9998639822006226
+# ---
+# name: test_probabilistic_sum_combiner.64
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.65
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.66
+  0.9999640583992004
+# ---
+# name: test_probabilistic_sum_combiner.67
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.68
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.69
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.7
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.70
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.71
+  0.9997007846832275
+# ---
+# name: test_probabilistic_sum_combiner.72
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.73
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.74
+  0.9998996257781982
+# ---
+# name: test_probabilistic_sum_combiner.75
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.76
+  0.9998052716255188
+# ---
+# name: test_probabilistic_sum_combiner.77
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.78
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.79
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.8
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.80
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.81
+  1.0
+# ---
+# name: test_probabilistic_sum_combiner.82
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.83
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.84
+  0.9997289180755615
+# ---
+# name: test_probabilistic_sum_combiner.85
+  1.0
+# ---
+# name: test_probabilistic_sum_combiner.86
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.87
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.88
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.89
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.9
+  1.0
+# ---
+# name: test_probabilistic_sum_combiner.90
+  1.0
+# ---
+# name: test_probabilistic_sum_combiner.91
+  0.9999001026153564
+# ---
+# name: test_probabilistic_sum_combiner.92
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.93
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.94
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.95
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.96
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.97
+  0.9996708631515503
+# ---
+# name: test_probabilistic_sum_combiner.98
+  0.0
+# ---
+# name: test_probabilistic_sum_combiner.99
+  0.0
+# ---
+# name: test_rank_avg_combiner
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.1
+  0.0
+# ---
+# name: test_rank_avg_combiner.10
+  0.0
+# ---
+# name: test_rank_avg_combiner.11
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.12
+  0.0
+# ---
+# name: test_rank_avg_combiner.13
+  0.0
+# ---
+# name: test_rank_avg_combiner.14
+  0.0
+# ---
+# name: test_rank_avg_combiner.15
+  0.0
+# ---
+# name: test_rank_avg_combiner.16
+  0.0
+# ---
+# name: test_rank_avg_combiner.17
+  0.0
+# ---
+# name: test_rank_avg_combiner.18
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.19
+  0.0
+# ---
+# name: test_rank_avg_combiner.2
+  0.0
+# ---
+# name: test_rank_avg_combiner.20
+  0.0
+# ---
+# name: test_rank_avg_combiner.21
+  1.0
+# ---
+# name: test_rank_avg_combiner.22
+  0.0
+# ---
+# name: test_rank_avg_combiner.23
+  0.0
+# ---
+# name: test_rank_avg_combiner.24
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.25
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.26
+  0.0
+# ---
+# name: test_rank_avg_combiner.27
+  0.0
+# ---
+# name: test_rank_avg_combiner.28
+  0.0
+# ---
+# name: test_rank_avg_combiner.29
+  0.0
+# ---
+# name: test_rank_avg_combiner.3
+  1.0
+# ---
+# name: test_rank_avg_combiner.30
+  0.0
+# ---
+# name: test_rank_avg_combiner.31
+  0.0
+# ---
+# name: test_rank_avg_combiner.32
+  0.0
+# ---
+# name: test_rank_avg_combiner.33
+  0.0
+# ---
+# name: test_rank_avg_combiner.34
+  0.0
+# ---
+# name: test_rank_avg_combiner.35
+  0.0
+# ---
+# name: test_rank_avg_combiner.36
+  0.0
+# ---
+# name: test_rank_avg_combiner.37
+  0.0
+# ---
+# name: test_rank_avg_combiner.38
+  0.0
+# ---
+# name: test_rank_avg_combiner.39
+  0.0
+# ---
+# name: test_rank_avg_combiner.4
+  0.0
+# ---
+# name: test_rank_avg_combiner.40
+  0.0
+# ---
+# name: test_rank_avg_combiner.41
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.42
+  0.0
+# ---
+# name: test_rank_avg_combiner.43
+  0.0
+# ---
+# name: test_rank_avg_combiner.44
+  0.0
+# ---
+# name: test_rank_avg_combiner.45
+  0.0
+# ---
+# name: test_rank_avg_combiner.46
+  1.0
+# ---
+# name: test_rank_avg_combiner.47
+  0.0
+# ---
+# name: test_rank_avg_combiner.48
+  0.0
+# ---
+# name: test_rank_avg_combiner.49
+  0.0
+# ---
+# name: test_rank_avg_combiner.5
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.50
+  1.0
+# ---
+# name: test_rank_avg_combiner.51
+  0.0
+# ---
+# name: test_rank_avg_combiner.52
+  0.0
+# ---
+# name: test_rank_avg_combiner.53
+  0.0
+# ---
+# name: test_rank_avg_combiner.54
+  0.0
+# ---
+# name: test_rank_avg_combiner.55
+  0.0
+# ---
+# name: test_rank_avg_combiner.56
+  0.0
+# ---
+# name: test_rank_avg_combiner.57
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.58
+  0.0
+# ---
+# name: test_rank_avg_combiner.59
+  0.0
+# ---
+# name: test_rank_avg_combiner.6
+  0.0
+# ---
+# name: test_rank_avg_combiner.60
+  0.0
+# ---
+# name: test_rank_avg_combiner.61
+  0.0
+# ---
+# name: test_rank_avg_combiner.62
+  0.0
+# ---
+# name: test_rank_avg_combiner.63
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.64
+  0.0
+# ---
+# name: test_rank_avg_combiner.65
+  0.0
+# ---
+# name: test_rank_avg_combiner.66
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.67
+  0.0
+# ---
+# name: test_rank_avg_combiner.68
+  0.0
+# ---
+# name: test_rank_avg_combiner.69
+  0.0
+# ---
+# name: test_rank_avg_combiner.7
+  0.0
+# ---
+# name: test_rank_avg_combiner.70
+  0.0
+# ---
+# name: test_rank_avg_combiner.71
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.72
+  0.0
+# ---
+# name: test_rank_avg_combiner.73
+  0.0
+# ---
+# name: test_rank_avg_combiner.74
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.75
+  0.0
+# ---
+# name: test_rank_avg_combiner.76
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.77
+  0.0
+# ---
+# name: test_rank_avg_combiner.78
+  0.0
+# ---
+# name: test_rank_avg_combiner.79
+  0.0
+# ---
+# name: test_rank_avg_combiner.8
+  0.0
+# ---
+# name: test_rank_avg_combiner.80
+  0.0
+# ---
+# name: test_rank_avg_combiner.81
+  1.0
+# ---
+# name: test_rank_avg_combiner.82
+  0.0
+# ---
+# name: test_rank_avg_combiner.83
+  0.0
+# ---
+# name: test_rank_avg_combiner.84
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.85
+  1.0
+# ---
+# name: test_rank_avg_combiner.86
+  0.0
+# ---
+# name: test_rank_avg_combiner.87
+  0.0
+# ---
+# name: test_rank_avg_combiner.88
+  0.0
+# ---
+# name: test_rank_avg_combiner.89
+  0.0
+# ---
+# name: test_rank_avg_combiner.9
+  1.0
+# ---
+# name: test_rank_avg_combiner.90
+  1.0
+# ---
+# name: test_rank_avg_combiner.91
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.92
+  0.0
+# ---
+# name: test_rank_avg_combiner.93
+  0.0
+# ---
+# name: test_rank_avg_combiner.94
+  0.0
+# ---
+# name: test_rank_avg_combiner.95
+  0.0
+# ---
+# name: test_rank_avg_combiner.96
+  0.0
+# ---
+# name: test_rank_avg_combiner.97
+  0.9996547102928162
+# ---
+# name: test_rank_avg_combiner.98
+  0.0
+# ---
+# name: test_rank_avg_combiner.99
+  0.0
+# ---
+# name: test_softmax_pooling_combiner
+  0.7972226142883301
+# ---
+# name: test_softmax_pooling_combiner.1
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.10
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.11
+  0.979702353477478
+# ---
+# name: test_softmax_pooling_combiner.12
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.13
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.14
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.15
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.16
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.17
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.18
+  0.7530332803726196
+# ---
+# name: test_softmax_pooling_combiner.19
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.2
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.20
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.21
+  0.7335807681083679
+# ---
+# name: test_softmax_pooling_combiner.22
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.23
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.24
+  0.8600189685821533
+# ---
+# name: test_softmax_pooling_combiner.25
+  0.7312822937965393
+# ---
+# name: test_softmax_pooling_combiner.26
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.27
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.28
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.29
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.3
+  0.7439036965370178
+# ---
+# name: test_softmax_pooling_combiner.30
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.31
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.32
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.33
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.34
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.35
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.36
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.37
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.38
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.39
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.4
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.40
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.41
+  0.8085958957672119
+# ---
+# name: test_softmax_pooling_combiner.42
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.43
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.44
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.45
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.46
+  0.7392295002937317
+# ---
+# name: test_softmax_pooling_combiner.47
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.48
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.49
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.5
+  0.8148291707038879
+# ---
+# name: test_softmax_pooling_combiner.50
+  1.0
+# ---
+# name: test_softmax_pooling_combiner.51
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.52
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.53
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.54
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.55
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.56
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.57
+  0.7471136450767517
+# ---
+# name: test_softmax_pooling_combiner.58
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.59
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.6
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.60
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.61
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.62
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.63
+  0.8411201238632202
+# ---
+# name: test_softmax_pooling_combiner.64
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.65
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.66
+  0.9504817724227905
+# ---
+# name: test_softmax_pooling_combiner.67
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.68
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.69
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.7
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.70
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.71
+  0.7432140111923218
+# ---
+# name: test_softmax_pooling_combiner.72
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.73
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.74
+  0.8754286766052246
+# ---
+# name: test_softmax_pooling_combiner.75
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.76
+  0.795221209526062
+# ---
+# name: test_softmax_pooling_combiner.77
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.78
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.79
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.8
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.80
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.81
+  0.8991925120353699
+# ---
+# name: test_softmax_pooling_combiner.82
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.83
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.84
+  0.7537870407104492
+# ---
+# name: test_softmax_pooling_combiner.85
+  0.7310585975646973
+# ---
+# name: test_softmax_pooling_combiner.86
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.87
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.88
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.89
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.9
+  0.8009795546531677
+# ---
+# name: test_softmax_pooling_combiner.90
+  0.8592972755432129
+# ---
+# name: test_softmax_pooling_combiner.91
+  0.8758864998817444
+# ---
+# name: test_softmax_pooling_combiner.92
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.93
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.94
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.95
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.96
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.97
+  0.7344680428504944
+# ---
+# name: test_softmax_pooling_combiner.98
+  0.0
+# ---
+# name: test_softmax_pooling_combiner.99
+  0.0
+# ---

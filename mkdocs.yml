@@ -1,0 +1,77 @@
+site_name: COLT Docs
+site_author: "Etegent Technologies ML Team"
+
+theme:
+    name: material
+    features:
+    - search.suggest
+    - search.highlight
+    - navigation.tracking
+    - toc.follow
+    - content.code.copy
+    palette:
+    # See options to customise your color scheme here:
+    # https://squidfunk.github.io/mkdocs-material/setup/changing-the-colors/
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+markdown_extensions:
+# Python Markdown
+- admonition
+
+# Python Markdown Extensions
+- pymdownx.highlight:
+    anchor_linenums: true
+    line_spans: __span
+    pygments_lang_class: true
+- pymdownx.inlinehilite
+- pymdownx.snippets
+- pymdownx.superfences
+
+plugins:
+  autorefs: {}
+  search: {}
+  gen-files:
+    scripts:
+    - scripts/gen_ref_pages.py
+  literate-nav:
+    nav_file: SUMMARY.md
+  section-index: {}
+  mkdocstrings:
+    handlers:
+      python:
+        paths: [.]
+        inventories:
+          - https://docs.python.org/3/objects.inv
+        options:
+          members_order: source
+          separate_signature: true
+          filters: ["!^_"]
+          show_root_heading: true
+          show_if_no_docstring: true
+          show_signature_annotations: true
+          show_symbol_type_toc: true
+          filters: public
+          extensions:
+          - griffe_inherited_docstrings
+
+  group:
+    enabled: !ENV OFFLINE
+    plugins:
+    - offline
+    - optimize
+    - privacy
+
+
+nav:
+- Home: index.md
+- Extra Info: info/
+- Python API: reference/
