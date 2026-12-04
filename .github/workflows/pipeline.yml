@@ -28,7 +28,7 @@ jobs:
         run: pre-commit run --all-files
 
       - name: Install test dependencies
-        run: pip install pytest syrupy
+        run: pip install pytest syrupy seaborn
 
       - name: Run tests
         run: pytest
