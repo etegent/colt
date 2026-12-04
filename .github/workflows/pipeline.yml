@@ -22,7 +22,7 @@ jobs:
         run: pip install .[all]
 
       - name: Install pre-commit
-        run: pip install pre-commit
+        run: pip install pre-commit requests
 
       - name: Run pre-commit hooks
         run: pre-commit run --all-files
