@@ -1,6 +1,4 @@
 name: CI/CD Pipeline
-env:
-  TEST_PROJECT_DIR: tests
 on:
   push:
     branches: [ main, dev, setup-gha-testing ]
@@ -33,4 +31,4 @@ jobs:
         run: pip install pytest syrupy
 
       - name: Run tests
-        run: pytest "${env.TEST_PROJECT_DIR}"
+        run: pytest
