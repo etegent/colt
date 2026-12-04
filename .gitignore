@@ -155,7 +155,6 @@ docs/*.rst
 *.json
 example.py
 *.lprof
-*.yaml
 *.ipynb
 *lightning_logs
 *.devcontainer
