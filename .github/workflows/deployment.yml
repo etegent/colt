@@ -10,11 +10,8 @@ permissions:
   id-token: write
 jobs:
   build-docs:
-    # needs: lint_and_test
     runs-on: ubuntu-latest
-    
     steps:
-    
       - name: Checkout code
         uses: actions/checkout@v4
 
@@ -25,7 +22,6 @@ jobs:
 
       - name: Install project
         run: pip install .
-
 
       - name: Build docs for GitHub Pages
         run: |
@@ -39,6 +35,7 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: './site'
+
   deploy-docs:
     environment:
       name: github-pages
@@ -50,30 +47,32 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-  # deploy_and_release:
-  
-  #   needs: make_docs
-  #   runs-on: ubuntu-latest
-  #   environment: deployment
-  #   permissions:
-  #     # IMPORTANT: this permission is mandatory for Trusted Publishing
-  #     id-token: write
-  #   steps:
-  #     - name: Create GitHub Release
-  #       uses: softprops/action-gh-release@v1
-  #       with:
-  #         tag_name: v${{ github.run_number }}
-  #         name: "Release v${{ github.run_number }}"
-  #       env:
-  #         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  release-and-publish:
+    needs: deploy_docs
+    runs-on: ubuntu-latest
+    environment: deployment
+    permissions:
+      # IMPORTANT: this permission is mandatory for Trusted Publishing
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: echo "TEst that needs manual"
+      # - name: Create GitHub Release
+      #   uses: softprops/action-gh-release@v1
+      #   with:
+      #     tag_name: v${{ github.run_number }}
+      #     name: "Release v${{ github.run_number }}"
+      #   env:
+      #     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  #     - name: Build package
-  #       run: |
-  #         pip install build
-  #         python -m build
+      # - name: Build package
+      #   run: |
+      #     pip install build
+      #     python -m build
 
-  #     - name: Publish to PyPI (Trusted Publisher)
-  #       uses: pypa/gh-action-pypi-publish@v1.8.6
-  #       with:
-  #         repository-url: https://upload.pypi.org/legacy/
-  #       # Trusted publisher uses OIDC — no API token needed
+      # - name: Publish to PyPI (Trusted Publisher)
+      #   uses: pypa/gh-action-pypi-publish@v1.8.6
+      #   with:
+      #     repository-url: https://upload.pypi.org/legacy/
+      #   # Trusted publisher uses OIDC — no API token needed
