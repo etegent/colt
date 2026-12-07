@@ -50,14 +50,14 @@ jobs:
   release-and-publish:
     needs: deploy-docs
     runs-on: ubuntu-latest
-    environment: deployment
+    environment: testpypi
     permissions:
       # IMPORTANT: this permission is mandatory for Trusted Publishing
       id-token: write
     steps:
-      - uses: actions/checkout@v4
-      - name: Test
-        run: echo "TEst that needs manual"
+      # - uses: actions/checkout@v4
+      # - name: Test
+      #   run: echo "TEst that needs manual"
       # - name: Create GitHub Release
       #   uses: softprops/action-gh-release@v1
       #   with:
@@ -66,13 +66,18 @@ jobs:
       #   env:
       #     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # - name: Build package
-      #   run: |
-      #     pip install build
-      #     python -m build
+      - name: Build package
+        run: |
+          pip install build
+          python -m build
 
       # - name: Publish to PyPI (Trusted Publisher)
       #   uses: pypa/gh-action-pypi-publish@v1.8.6
       #   with:
       #     repository-url: https://upload.pypi.org/legacy/
-      #   # Trusted publisher uses OIDC — no API token needed
+
+      - name: Publish package distributions to TestPyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          repository-url: https://test.pypi.org/legacy/
+        # Trusted publisher uses OIDC — no API token needed
