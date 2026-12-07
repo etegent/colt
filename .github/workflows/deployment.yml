@@ -45,6 +45,7 @@ jobs:
         uses: actions/deploy-pages@v4
   deploy-docs:
     environment:
+      name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build-docs
