@@ -3,7 +3,7 @@ requires = ["setuptools>=64.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "etegent-colt"
+name = "coltml"
 authors = [
     {name = "Matt Heeter", email = "matt.heeter@etegent.com"}
 ]
@@ -50,7 +50,7 @@ cleanlab = [
     "cleanlab"
 ]
 all = [
-    "etegent-colt[similarity,clip,cleanlab]"
+    "coltml[similarity,clip,cleanlab]"
 ]
 
 [project.scripts]

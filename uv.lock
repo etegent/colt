@@ -995,7 +995,7 @@ wheels = [
 ]
 
 [[package]]
-name = "etegent-colt"
+name = "coltml"
 source = { editable = "." }
 default-groups = ["dev", "docs"]
 dependencies = [
@@ -1069,7 +1069,7 @@ docs = [
 requires-dist = [
     { name = "cleanlab", marker = "extra == 'cleanlab'" },
     { name = "clip", marker = "extra == 'clip'", git = "https://github.com/openai/CLIP.git?rev=d05afc436d78f1c48dc0dbf8e5980a9d471f35f6" },
-    { name = "etegent-colt", extras = ["cleanlab", "clip", "similarity"], marker = "extra == 'all'" },
+    { name = "coltml", extras = ["cleanlab", "clip", "similarity"], marker = "extra == 'all'" },
     { name = "ftfy", marker = "extra == 'clip'" },
     { name = "markdown-pytest" },
     { name = "matplotlib", specifier = ">=3.10.8" },
