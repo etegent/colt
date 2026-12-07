@@ -66,6 +66,9 @@ jobs:
       #   env:
       #     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Install project
+        run: pip install .[all]
+        
       - name: Build package
         run: |
           pip install build
