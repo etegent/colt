@@ -42,8 +42,7 @@ clip = [
     "regex",
     "torch",
     "torchvision>=0.18",
-    "tqdm",
-    "clip @ git+https://github.com/openai/CLIP.git"
+    "tqdm"
 ]
 cleanlab = [
     "cleanlab"
