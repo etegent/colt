@@ -48,7 +48,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   release-and-publish:
-    needs: deploy_docs
+    needs: deploy-docs
     runs-on: ubuntu-latest
     environment: deployment
     permissions:
