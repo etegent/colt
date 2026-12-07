@@ -8,8 +8,8 @@ authors = [
     {name = "Matt Heeter", email = "matt.heeter@etegent.com"}
 ]
 maintainers = [
-    {name = "Matt Heeter", email = "matt.heeter@etegent.com"},
-    {name = "Charles Hill", email = "charles.hill@etegent.com"}
+    {name = "Charles Hill", email = "charles.hill@etegent.com"},
+    {name = "Jason Gottweis", email = "jason.gottweis@etegent.com"}
 ]
 description = "COrrective Lens for Testing"
 readme = "README.md"
@@ -29,7 +29,6 @@ dependencies = [
 license = "MIT"
 license-files = ["license_header.txt"]
 dynamic = ["version"]
-classifiers = ["Private :: Do Not Upload"]
 
 [project.optional-dependencies]
 similarity = [
