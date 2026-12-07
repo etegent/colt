@@ -43,4 +43,4 @@ and `colt.config`. A default configuration can be found in `colt.config.default_
 For testing COLT filters in "laboratory" like conditions, see the `colt.noising` and `cold.api` modules.
 """
 
-__version__ = "26.11.0"
+__version__ = "26.11.1"
