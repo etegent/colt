@@ -1,7 +1,7 @@
 name: Deploy
 on:
   push:
-    branches: [ main ]
+    branches: [ main, add-deployment-github-action ]
   workflow_dispatch:
 
 jobs:
