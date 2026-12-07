@@ -7,14 +7,6 @@ be implemented by users for more exotic scenarios.
 
 ## Examples
 
-### Running a filter:
-
-_TODO_
-
-### Running a filter on a noisy dataset
-
-_TODO_
-
 ### Running a Noising and Filtering Experiment
 ```python
 from colt.data import Dataset
@@ -67,6 +59,10 @@ filter_combiner = FilterCombiner([DonutFilter(80), GroupedFAFilter()], max_probs
 filter_results = filter_combiner(example_noisy_dataset)
 new_dataset = filter_combiner.drop_annotations(example_noisy_dataset, filter_results[0], drop_threshold=0.5)
 ```
+
+### Additional Examples
+
+Additional Examples can be found on our [docs site](https://etegent.github.io/colt/info/)
 
 ## Contributing
 
