@@ -3,13 +3,13 @@ requires = ["setuptools>=64.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "etegent-colt"
+name = "coltml"
 authors = [
     {name = "Matt Heeter", email = "matt.heeter@etegent.com"}
 ]
 maintainers = [
-    {name = "Matt Heeter", email = "matt.heeter@etegent.com"},
-    {name = "Charles Hill", email = "charles.hill@etegent.com"}
+    {name = "Charles Hill", email = "charles.hill@etegent.com"},
+    {name = "Jason Gottweis", email = "jason.gottweis@etegent.com"}
 ]
 description = "COrrective Lens for Testing"
 readme = "README.md"
@@ -29,7 +29,6 @@ dependencies = [
 license = "MIT"
 license-files = ["license_header.txt"]
 dynamic = ["version"]
-classifiers = ["Private :: Do Not Upload"]
 
 [project.optional-dependencies]
 similarity = [
@@ -43,14 +42,13 @@ clip = [
     "regex",
     "torch",
     "torchvision>=0.18",
-    "tqdm",
-    "clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"
+    "tqdm"
 ]
 cleanlab = [
     "cleanlab"
 ]
 all = [
-    "etegent-colt[similarity,clip,cleanlab]"
+    "coltml[similarity,clip,cleanlab]"
 ]
 
 [project.scripts]
