@@ -66,14 +66,21 @@ jobs:
       #   env:
       #     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Install project
-        run: pip install .[all]
-        
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
       - name: Build package
         run: |
           pip install build
           python -m build
 
+      # - name: Store the distribution packages
+      #   uses: actions/upload-artifact@v5
+      #   with:
+      #     name: python-package-distributions
+      #     path: dist/
       # - name: Publish to PyPI (Trusted Publisher)
       #   uses: pypa/gh-action-pypi-publish@v1.8.6
       #   with:
