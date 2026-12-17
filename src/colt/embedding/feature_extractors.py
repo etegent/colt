@@ -25,6 +25,7 @@
 
 from os import PathLike
 
+import timm
 import torch
 import typing_extensions as tp
 from PIL.Image import Image
@@ -37,6 +38,33 @@ StrPath: tp.TypeAlias = str | PathLike[str]
 
 DEFAULT_DEVICE: tp.Final = "cuda" if torch.cuda.is_available() else "cpu"
 
+
+def load_clip(device="cpu"):
+    """Function to replicate the CLIP packages clip.load."""
+    model = timm.create_model(
+        "vit_base_patch32_clip_quickgelu_224.openai",
+        pretrained=True
+    ).to(device).eval()
+
+    config = timm.data.resolve_model_data_config(model)
+    image_size = config["input_size"][-1]
+
+    preprocessing_steps = [
+        tv2.Resize(
+            image_size,
+            interpolation=tv2.InterpolationMode.BICUBIC
+        ),
+        tv2.CenterCrop(image_size),
+        tv2.RGB(),
+        tv2.Normalize(
+                    mean=config["mean"],
+                    std=config["std"]
+        )
+    ]
+
+    preprocess = tv2.Compose(preprocessing_steps)
+
+    return model, preprocess
 
 def get_clip_embedder(device: str = DEFAULT_DEVICE):
     """Get callable that embeds a batch of image tensors with CLIP.
@@ -53,23 +81,14 @@ def get_clip_embedder(device: str = DEFAULT_DEVICE):
     Returns:
         Callable that processes and embeds images with CLIP.
     """
-    try:
-        import clip
-    except ModuleNotFoundError as e:
-        msg = "CLIP could not be imported. Make sure to install its dependencies with pip install colt[clip]"
-        raise ImportError(msg) from e
-    model, preprocess_function = clip.load("ViT-B/32", device=device)
+    model, preprocess_function = load_clip(device=device)
     model.eval()
-    # Remove the to_rgb conversion bc it requires a PIL image
-    preprocess_function.transforms[2] = tv2.RGB()
-    # Remove the ToTensor transform bc already tensor
-    preprocess_function.transforms.pop(3)
     to_tensor = tv2.Compose([tv2.ToImage(), tv2.ToDtype(torch.float32, scale=True)])
 
     def embed(images: list[Image]) -> torch.Tensor:
         image_batch = torch.stack([to_tensor(img) for img in images])
         input = preprocess_function(image_batch).to(device)
-        return model.encode_image(input)
+        return model(input)
 
     return embed
 

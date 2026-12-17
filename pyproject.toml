@@ -24,7 +24,8 @@ dependencies = [
     "rich",
     "pillow",
     "rasterio",
-    "markdown-pytest"
+    "markdown-pytest",
+    "timm"
 ]
 license = "MIT"
 license-files = ["license_header.txt"]
