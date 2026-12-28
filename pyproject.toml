@@ -97,6 +97,10 @@ dev = [
     "pydocstyle",
     "ipywidgets",
     "jupyter",
+    "markdown-pytest>=0.6.6",
+    "seaborn>=0.13.2",
+    "pytest-random-order>=1.2.0",
+    "detect-test-pollution>=1.2.0",
 ]
 docs = [
     "markdown>=3.9",

@@ -231,6 +231,12 @@ class CocoAnnotation(DataclassIOMixin):
 
     This field MUST be included IF the keypoints field is present.
     """
+    class_confidences: list[dict[str, float]] | None = None
+    """OPTIONAL probability vectors for each category
+
+    A list of confidence scores per class, where for each class there is a dictionary of size one with
+    the key being the class name and the key being the confidence score. Ex. [{"car": 0.412309},{...}]
+    """
     metadata: dict | None = None
     """OPTIONAL general field that was added by Etegent to store miscellaneous data"""
 

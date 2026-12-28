@@ -41,30 +41,22 @@ DEFAULT_DEVICE: tp.Final = "cuda" if torch.cuda.is_available() else "cpu"
 
 def load_clip(device="cpu"):
     """Function to replicate the CLIP packages clip.load."""
-    model = timm.create_model(
-        "vit_base_patch32_clip_quickgelu_224.openai",
-        pretrained=True
-    ).to(device).eval()
+    model = timm.create_model("vit_base_patch32_clip_quickgelu_224.openai", pretrained=True).to(device).eval()
 
     config = timm.data.resolve_model_data_config(model)
     image_size = config["input_size"][-1]
 
     preprocessing_steps = [
-        tv2.Resize(
-            image_size,
-            interpolation=tv2.InterpolationMode.BICUBIC
-        ),
+        tv2.Resize(image_size, interpolation=tv2.InterpolationMode.BICUBIC),
         tv2.CenterCrop(image_size),
         tv2.RGB(),
-        tv2.Normalize(
-                    mean=config["mean"],
-                    std=config["std"]
-        )
+        tv2.Normalize(mean=config["mean"], std=config["std"]),
     ]
 
     preprocess = tv2.Compose(preprocessing_steps)
 
     return model, preprocess
+
 
 def get_clip_embedder(device: str = DEFAULT_DEVICE):
     """Get callable that embeds a batch of image tensors with CLIP.

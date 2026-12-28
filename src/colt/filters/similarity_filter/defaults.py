@@ -25,10 +25,17 @@
 
 from __future__ import annotations
 
+import copy
 from collections.abc import Callable
 
 import torch
 import typing_extensions as tp
+
+from colt.filters.similarity_filter.distance_tools import (
+    ArrayFAx1,
+    DatasetEmbeddingDistanceAggregationFn,
+    DatasetEmbeddingDistanceFn,
+)
 
 from . import distance_tools as sim_dist
 from .base import SimilarityFilter
@@ -39,16 +46,40 @@ if tp.TYPE_CHECKING:
 
 __all__ = (
     "BaselineSimilarityFilter",
-    "baseline_algorithm",
-    "ablation_similarity_algorithm",
+    "BaselineSimilarityAlgorithm",
     "AblationSimilarityFilter",
+    "AblationSimilarityAlgorithm",
 )
 
-baseline_algorithm = DistanceToTP(
+_baseline_algorithm = DistanceToTP(
     sim_dist.embedding_dist(torch.cdist, p=2),
     sim_dist.embedding_distance_aggregation(sim_dist.get_min_dist),
     sim_dist.min_max_norm,
 )
+
+
+def BaselineSimilarityAlgorithm(
+    get_distance: DatasetEmbeddingDistanceFn | None = None,
+    get_aggregate: DatasetEmbeddingDistanceAggregationFn | None = None,
+    normalize_distances: Callable[[ArrayFAx1], ArrayFAx1] | None = None,
+):
+    """Alias for the baseline implementation of the SimilarityAlgorithm.
+
+    Settings:
+        - torch.cdist L2 distance
+        - minimum distance aggregation
+        - min-max distance normalization
+    """
+    algo = copy.deepcopy(_baseline_algorithm)
+
+    if get_distance:
+        algo.get_distance = get_distance
+    if get_aggregate:
+        algo.get_aggregate = get_aggregate
+    if normalize_distances:
+        algo.normalize_distances = normalize_distances
+
+    return algo
 
 
 def BaselineSimilarityFilter(
@@ -67,7 +98,7 @@ def BaselineSimilarityFilter(
         - min-max distance normalization
     """
     if similarity_algorithm is None:
-        similarity_algorithm = baseline_algorithm
+        similarity_algorithm = BaselineSimilarityAlgorithm()
 
     return SimilarityFilter(
         model,
@@ -79,11 +110,35 @@ def BaselineSimilarityFilter(
     )
 
 
-ablation_similarity_algorithm = DistanceToTP(
+_ablation_similarity_algorithm = DistanceToTP(
     sim_dist.embedding_dist(sim_dist.torch_cosine_distance_pairwise, expects_tensors=True),
     sim_dist.embedding_distance_aggregation(sim_dist.softmin),
     sim_dist.min_max_norm,
 )
+
+
+def AblationSimilarityAlgorithm(
+    get_distance: DatasetEmbeddingDistanceFn | None = None,
+    get_aggregate: DatasetEmbeddingDistanceAggregationFn | None = None,
+    normalize_distances: Callable[[ArrayFAx1], ArrayFAx1] | None = None,
+):
+    """Alias for the baseline implementation of the SimilarityAlgorithm.
+
+    Settings:
+        - torch.cdist L2 distance
+        - minimum distance aggregation
+        - min-max distance normalization
+    """
+    algo = copy.deepcopy(_ablation_similarity_algorithm)
+
+    if get_distance:
+        algo.get_distance = get_distance
+    if get_aggregate:
+        algo.get_aggregate = get_aggregate
+    if normalize_distances:
+        algo.normalize_distances = normalize_distances
+
+    return algo
 
 
 def AblationSimilarityFilter(
@@ -103,7 +158,7 @@ def AblationSimilarityFilter(
     - Min-max distance normalization
     """
     if similarity_algorithm is None:
-        similarity_algorithm = ablation_similarity_algorithm
+        similarity_algorithm = AblationSimilarityAlgorithm()
     if process_embedding is None:
         from sklearn.decomposition import PCA
 

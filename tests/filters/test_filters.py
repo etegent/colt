@@ -39,7 +39,8 @@ from colt.filters import (
 )
 from colt.filters.classification_embedding_filter import ClassificationEmbeddingFilter
 from colt.filters.confidence_filter import mmad_standardize, sigmoid
-from colt.filters.similarity_filter.defaults import baseline_algorithm
+from colt.filters.similarity_filter import distance_tools
+from colt.filters.similarity_filter.defaults import BaselineSimilarityAlgorithm
 
 
 def test_donut_filter(synthetic_dataset_full, snapshot):
@@ -86,19 +87,11 @@ def test_category_filter(synthetic_dataset_full, snapshot):
 # Still doesn't use synthetic tests since it needs to open a real image--will have to synthetically generate these asp
 def test_clip_similarity_filter(synthetic_dataset_one_category):
     torch = pytest.importorskip("torch")
-    _ = pytest.importorskip("clip", reason="clip optional dependencies not installed.")
-
-    baseline_algorithm.normalize_distances = lambda x: x
-
-    clip_filter = SimilarityFilter(
-        model=None,
-        get_dataloader=None,
-        similarity_algorithm=baseline_algorithm,
-    )
+    clip_filter = SimilarityFilter(None, None, BaselineSimilarityAlgorithm(normalize_distances=distance_tools.no_norm))
 
     # Removing the first 5 ground truth
-    synthetic_dataset_one_category.slice(
-        truth_ids=[ann.id for ann in synthetic_dataset_one_category.truth.annotations[5:]], in_place=True
+    synthetic_dataset_one_category = synthetic_dataset_one_category.slice(
+        truth_ids=[ann.id for ann in synthetic_dataset_one_category.truth.annotations[5:]]
     )
 
     # seed torch

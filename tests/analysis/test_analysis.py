@@ -26,7 +26,7 @@ import numpy as np
 from colt._testing.synthetic_data import generate_pred_embeddings
 from colt.analysis import beta_from_mean, fas_truth_and_pred, make_sparse_datasets, sparsity_truth_dataframe
 from colt.filters import BaselineSimilarityFilter
-from colt.filters.similarity_filter.defaults import baseline_algorithm
+from colt.filters.similarity_filter.defaults import BaselineSimilarityAlgorithm
 from colt.filters.similarity_filter.distance_tools import no_norm
 
 
@@ -50,11 +50,10 @@ def test_beta_from_mean():
 
 def test_sparsity_truth_dataframe(synthetic_dataset_one_category):
     noisy_ds = make_sparse_datasets(synthetic_dataset_one_category, means=[0.5], seeds=(1, 2))[0]["dataset"][-1]
-    baseline_algorithm.normalize_distances = no_norm
     cached_embeddings = generate_pred_embeddings(noisy_ds)
 
-    filter = BaselineSimilarityFilter(None, None, baseline_algorithm)
-    fo = filter(noisy_ds, cached_embed=cached_embeddings)
+    sim_filter = BaselineSimilarityFilter(None, None, BaselineSimilarityAlgorithm(normalize_distances=no_norm))
+    fo = sim_filter(noisy_ds, cached_embed=cached_embeddings)
 
     # synthetic_dataset_full doesn't have any false alarms to begin with
     df = sparsity_truth_dataframe(fo, synthetic_dataset_one_category, noisy_ds)
@@ -83,10 +82,9 @@ def test_fas_truth_and_pred(synthetic_dataset_full):
     truth = np.zeros_like(noisy_ds.get_FAs())
     truth[pseudo_fa_id == noisy_ds.get_FAs()] = 1
 
-    baseline_algorithm.normalize_distances = no_norm
     cached_embeddings = generate_pred_embeddings(synthetic_dataset_full)
-    filter = BaselineSimilarityFilter(None, None, baseline_algorithm)
-    fo = filter(noisy_ds, cached_embed=cached_embeddings)
+    sim_filter = BaselineSimilarityFilter(None, None, BaselineSimilarityAlgorithm(normalize_distances=no_norm))
+    fo = sim_filter(noisy_ds, cached_embed=cached_embeddings)
 
     truth_we_are_testing, _drop_probs = fas_truth_and_pred(fo, synthetic_dataset_full, noisy_ds)
     assert (truth == truth_we_are_testing).all()
